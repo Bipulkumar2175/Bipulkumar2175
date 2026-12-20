@@ -1,166 +1,240 @@
-
-
-\<div align="center">
-
 # 👋 Hey, I'm Bipul Kumar!
 
-### Aspiring Software Developer | B.Tech Computer Science Engineering
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer+in+Progress;Passionate+about+Problem+Solving;Exploring+Modern+Web+Technologies;Learning+DSA+with+C%2B%2B;Building+Real+World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Web+Developer+in+Progress;Passionate+about+Problem+Solving;Exploring+Modern+Web+Technologies;Learning+DSA+with+C%2B%2B;Building+Real+World+Projects)" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090979,50:00D9FF,100:141E30&text=BIPUL%20KUMAR&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&animation=fadeIn" width="100%"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer+in+Progress;Building+Real+World+Projects;DSA+%7C+C%2B%2B+%7C+JavaScript;Always+Learning+Something+New" />
 
-\<a href="[https://github.com/Bipulkumar2175](https://github.com/Bipulkumar2175)">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Bipulkumar2175&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Bipulkumar2175\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" alt="Profile Views"/>
-\</a>
-\<a href="[https://github.com/Bipulkumar2175?tab=followers](https://github.com/Bipulkumar2175?tab=followers)">
-&#x20; \<img src="[https://img.shields.io/github/followers/Bipulkumar2175?label=FOLLOWERS&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Bipulkumar2175?label=FOLLOWERS\&style=for-the-badge\&color=blue)" alt="Followers"/>
-\</a>
+<br/>
 
-\<br/>\<br/>
+<a href="https://github.com/Bipulkumar2175">
+<img src="https://img.shields.io/badge/GitHub-Profile-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/bipul-kumar-524408331">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://bipul-portfolio-fixed.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=vercel"/>
+</a>
 
-\<a href="[https://github.com/Bipulkumar2175](https://github.com/Bipulkumar2175)">
-&#x20; \<img src="[https://github.com/Bipulkumar2175.png](https://github.com/Bipulkumar2175.png)" width="150" alt="Bipul Kumar GitHub Avatar" style="border-radius:50%"/>
-\</a>
+<br/><br/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=Bipulkumar2175&label=PROFILE+VISITORS&color=00D9FF&style=for-the-badge"/>
 
----
-
-## 🚀 About Me
-
-I'm **Bipul Kumar**, a Computer Science Engineering student passionate about software development, full-stack technologies, and solving real-world problems through code.
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering.
-- 💻 Exploring Full Stack Web Development.
-- 🌱 Currently improving my JavaScript, React, and backend development skills.
-- 🧠 Practicing Data Structures & Algorithms using C++.
-- 🛠️ Building practical projects to strengthen my development skills.
-- 🎯 Goal: Become a skilled software engineer and build impactful applications.
-- 🤝 Open to collaboration, learning, and exciting development opportunities.
-
-> "Code. Learn. Build. Repeat."
+</div>
 
 ---
 
-## 💻 Tech Stack & Tools
+## ⚡ About Me
 
-### Programming Languages
+```javascript
+const bipul = {
+    name: "Bipul Kumar",
+    role: "Aspiring Software Developer",
+    education: "B.Tech Computer Science Engineering",
+    location: "Bhopal, India",
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,js](https://skillicons.dev/icons?i=c,cpp,js)" />
-\</p>
+    interests: [
+        "Full Stack Development",
+        "Problem Solving",
+        "Building Applications"
+    ],
 
-### Frontend Development
+    currentlyLearning: [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Data Structures & Algorithms"
+    ],
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react)" />
-\</p>
+    goal: "Become a skilled Software Engineer"
+};
 
-### Backend Development
+console.log("Let's build something amazing!");
+```
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+<details>
+<summary><b>✨ More About Me</b></summary>
 
-### Database & Tools
+- 🎓 Computer Science Engineering student at SIRT, Bhopal.
+- 💻 Interested in frontend and backend development.
+- 🧠 Practicing DSA using C++.
+- 🚀 Enjoy building practical applications.
+- 🌱 Continuously improving my development skills.
+- 🤝 Interested in learning and collaborating with developers.
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman)" />
-\</p>
-
----
-
-## 🔥 Featured Projects
-
-Here are some of the projects I'm working on and exploring:
-
-| Project               | Description                                              | Technologies          |
-| --------------------- | -------------------------------------------------------- | --------------------- |
-| 🚌 Yatrio             | Offline bus navigation and travel assistance application | Flutter, Dart         |
-| 🏠 RoomFinder         | Room rental platform for students and property owners    | HTML, CSS, Bootstrap  |
-|                       |                                                          |                       |
-| 🌐 Personal Portfolio | My personal developer portfolio                          | HTML, CSS, JavaScript |
-
-### 🌐 Explore My Work
-
-- [Personal Portfolio](https://bipul-portfolio-fixed.vercel.app/)
-- [GitHub Repositories](https://github.com/Bipulkumar2175?tab=repositories)
+</details>
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ My Tech Arsenal
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Bipulkumar2175&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Bipulkumar2175\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+**Programming Languages**
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bipulkumar2175&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Bipulkumar2175\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img src="https://skillicons.dev/icons?i=c,cpp,js" />
 
-\<br/>
+**Frontend Development**
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Bipulkumar2175&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Bipulkumar2175\&theme=tokyonight\&hide_border=true)" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
 
-\</div>
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+<details>
+<summary><b>🔍 Explore My Skills</b></summary>
+
+| Area | Technologies |
+|---|---|
+| Frontend | HTML, CSS, Bootstrap, React |
+| Backend | Node.js, Express.js |
+| Database | MySQL, MongoDB |
+| Programming | C, C++, JavaScript |
+| Tools | Git, GitHub, VS Code |
+
+</details>
 
 ---
 
-## 🧩 Coding Journey
+## 🚀 Featured Projects
 
-\<div align="center">
+<details open>
+<summary><b>🚌 Yatrio – Offline Bus Navigation App</b></summary>
 
-### Consistency is the key to improvement!
+An offline-first bus navigation application designed to help travelers navigate city bus routes.
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Bipulkumar2175&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Bipulkumar2175\&theme=tokyo-night\&hide_border=true)" width="100%" alt="GitHub Contribution Activity"/>
+**Technologies:** Flutter, Dart
 
-\</div>
+</details>
+
+<details>
+<summary><b>🏠 RoomFinder – Room Rental Platform</b></summary>
+
+A room rental website connecting students searching for accommodation with room owners.
+
+**Technologies:** HTML, CSS, Bootstrap
+
+</details>
+
+<details>
+<summary><b>🦷 Dental Clinic Website</b></summary>
+
+A web-based dental clinic project with frontend and backend development.
+
+**Technologies:** React, Node.js, Express.js
+
+</details>
+
+<details>
+<summary><b>🌐 Personal Portfolio</b></summary>
+
+My personal developer portfolio.
+
+**Live Demo:** [Visit Portfolio](https://bipul-portfolio-fixed.vercel.app/)
+
+</details>
+
+<div align="center">
+
+<a href="https://github.com/Bipulkumar2175?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-## 🎯 Current Learning Goals
+## 📊 GitHub Analytics
 
-- [x] HTML & CSS Fundamentals
-- [x] JavaScript Fundamentals
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bipulkumar2175&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bipulkumar2175&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Bipulkumar2175&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Bipulkumar2175/Bipulkumar2175/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🎯 Learning Roadmap
+
+<details open>
+<summary><b>💻 Web Development</b></summary>
+
+- [x] HTML Fundamentals
+- [x] CSS Fundamentals
+- [x] JavaScript Basics
 - [ ] Advanced JavaScript
-- [ ] React.js Development
-- [ ] Node.js & Express.js
-- [ ] Database Management
-- [ ] Data Structures & Algorithms
-- [ ] Building Full Stack Applications
+- [ ] React.js
+- [ ] Node.js & Express
+- [ ] Database Integration
+- [ ] Full Stack Development
+
+</details>
+
+<details>
+<summary><b>🧠 Data Structures & Algorithms</b></summary>
+
+- [x] C++ Fundamentals
+- [ ] Arrays & Strings
+- [ ] Linked Lists
+- [ ] Stacks & Queues
+- [ ] Trees & Graphs
+- [ ] Dynamic Programming
+
+</details>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/bipul-kumar-524408331](https://www.linkedin.com/in/bipul-kumar-524408331)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<a href="mailto:bipulkr2175@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<a href="[https://github.com/Bipulkumar2175](https://github.com/Bipulkumar2175)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://www.linkedin.com/in/bipul-kumar-524408331">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="mailto\:bipulkr2175\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<a href="https://github.com/Bipulkumar2175">
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://bipul-portfolio-fixed.vercel.app/](https://bipul-portfolio-fixed.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
+<a href="https://bipul-portfolio-fixed.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-\</div>
+<br/><br/>
 
----
-
-\<div align="center">
-
-### 💙 Thanks for visiting my profile!
+### 💡 Great developers are built through consistency.
 
 **Keep Learning | Keep Building | Keep Growing**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,100:00D9FF\&height=120\&section=footer)" width="100%" alt="Footer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:00D9FF&height=120&section=footer" width="100%"/>
 
-\</div>
-
+</div>
